@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Subscription Rows",
+  "version": "1.1.0",
+  "description": "One video per row with the original thumbnail, channel, views and a short description in YouTube Subscriptions.",
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "js": ["subscription-rows.user.js"],
+    "world": "MAIN",
+    "run_at": "document_start"
+  }]
+}

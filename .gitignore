@@ -1,0 +1,19 @@
+# Release builds and signing material
+/dist/
+*.zip
+*.crx
+*.pem
+*.key
+.env
+.env.*
+
+# Local tools, browser profiles and test output
+node_modules/
+__pycache__/
+.playwright-cli/
+output/
+test-results/
+chrome-test/
+user-data-dir/
+*.log
+.DS_Store
